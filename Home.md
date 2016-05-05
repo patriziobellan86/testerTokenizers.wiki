@@ -34,4 +34,7 @@ Per impostare le Regular Expression avviare l'interprete python con il file _Cre
 9.  Creazione grafici
 10. Creazione documentazione pdf
 
+### Autore e contatti:
 
+Patrizio Bellan
+patrizio.bellan@gmail.com
