@@ -1,10 +1,10 @@
 ## testerTokenizers
 
-Questo progetto è stato sviluppato durante il periodo di tirocinio persso il [CIMEC](http://web.unitn.it/cimec) dell'[Università degli Studi di Trento](http://www.unitn.it/)
+Questo progetto è stato sviluppato durante il periodo di tirocinio presso il [CIMEC](http://web.unitn.it/cimec) dell'[Università degli Studi di Trento](http://www.unitn.it/)
 
 ### Lo Scopo del progetto:
 
-Lo scopo di questo progetto è la realizzazione di un progremma software che testi gli strumenti di tokenizzazione presenti nel tools-kit [nltk](http://www.nltk.org/), con particolare attenzione rivolta verso la lingua italiana, al fine di individuare quelli più performanti.
+Lo scopo di questo progetto è la realizzazione di un programma software che testi gli strumenti di tokenizzazione presenti nel tools-kit [nltk](http://www.nltk.org/), con particolare attenzione rivolta verso la lingua italiana, al fine di individuare quelli più performanti.
 
 ### Le Risorse utilizzate:
 
